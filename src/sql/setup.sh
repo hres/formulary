@@ -7,9 +7,9 @@
 # ARGS (optional)   : qa
 ###############################################################################
 
-ccdd_qa_release_date="20261005"
-ccdd_current_release_date="20261006"
-db_previous_month="ccdd_2026_10_06_143918"
+ccdd_qa_release_date="20261102"
+ccdd_current_release_date="20261104"
+db_previous_month="ccdd_2026_11_04_132731"
 ccdd_current_date=$(date +'%Y%m%d')
 baseDir="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 distDir="$baseDir/../dist/$ccdd_current_date"
