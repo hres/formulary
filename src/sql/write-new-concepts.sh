@@ -22,7 +22,7 @@ baseDir="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 distDir="$baseDir/../dist"
 testDir="$baseDir/../sql/test"
 
-dbName="ccdd_2026_11_02_222124"
+dbName="ccdd_2026_12_01_221857"
 echo "Reading from generation $dbName..."
 echo
 
