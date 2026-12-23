@@ -1,0 +1,45 @@
+ntp_code,ntp_formal_name,changes
+9003771,lidocaine 5 % cutaneous gel,"ntp_status_effective_time: ""20240108"" -> ""20260326"""
+9015117,"SARSCoV2 S-protein mRNA, 5'[m27,3'-oGppp(m12'-O)ApG], 3'polyA+linker 10 mcg per 0.3 mL suspension for injection 1.8 mL vial","ntp_status_effective_time: ""20231023"" -> ""20240924"""
+9014136,octocog alfa 500 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+030dda79d32c9dc12a0b985071244a0b,semaglutide 1.34 mg per mL solution for injection,ADDED
+9015112,"SARSCoV2 S-protein mRNA, 5'(m7G-5'-ppp-5'-Gm), 3'polyA 0.1 mg per mL dispersion for injection 2.5 mL vial","ntp_status_effective_time: ""20230918"" -> ""20240924"""
+60185c76daa00fc100192b5845fe250f,palopegteriparatide 168 mcg per 0.56 mL solution for injection,ADDED
+9001309,calcitriol 3 mcg per g cutaneous ointment,DELETED
+1255cb9e3cc523f63031bb6624b6835f,daunorubicin (daunorubicin hydrochloride) 20 mg per 4 mL solution for injection,ADDED
+6a9ce2d22d79f634a457c6d524986222,ephedrine sulfate 50 mg per mL solution for injection,ADDED
+56023d3002a95cc07349de124675f0e1,nivolumab 120 mg per mL solution for injection,ADDED
+9009387,ethinyl estradiol 30 mcg and levonorgestrel 50 mcg oral tablet with ethinyl estradiol 30 mcg and levonorgestrel 125 mcg oral tablet with ethinyl estradiol 40 mcg and levonorgestrel 750 mcg oral tablet with lactose oral tablet,"ntp_type: ""Comb"" -> ""NA"""
+9014132,octocog alfa 250 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+9014130,octocog alfa 2000 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+9015048,andexanet alfa 200 mg per vial powder for solution for injection,DELETED
+9014134,octocog alfa 3000 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+9001160,solifenacin succinate 5 mg oral tablet,"ntp_status_effective_time: ""20060623"" -> ""20150730"""
+9001159,solifenacin succinate 10 mg oral tablet,"ntp_status_effective_time: ""20060623"" -> ""20150730"""
+9014127,octocog alfa 1000 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+9003858,atazanavir (atazanavir sulfate) 200 mg oral capsule,"ntp_status_effective_time: ""20040109"" -> ""20170418"""
+9015329,"ciprofloxacin (ciprofloxacin, ciprofloxacin hydrochloride) 1000 mg prolonged-release oral tablet",DELETED
+9008749,desogestrel 100 mcg and estradiol 25 mcg oral tablet with desogestrel 125 mcg and estradiol 25 mcg oral tablet with desogestrel 150 mcg and ethinyl estradiol 25 mcg oral tablet with lactose oral tablet,"ntp_type: ""Comb"" -> ""NA"""
+9005865,ivacaftor 125 mg and lumacaftor 200 mg oral tablet,DELETED
+9003470,methylprednisolone (methylprednisolone sodium succinate) 40 mg per vial powder for solution for injection,"ntp_status: ""INACTIVE"" -> ""ACTIVE""
+ntp_status_effective_time: ""20250730"" -> ""20000301"""
+9012413,baclofen 40 mg per 20 mL solution for injection ampoule,DELETED
+9004610,micafungin sodium 100 mg per vial powder for solution for injection,"ntp_status: ""ACTIVE"" -> ""INACTIVE""
+ntp_status_effective_time: ""20091217"" -> ""20260731"""
+9014988,semaglutide 0.68 mg per mL solution for injection,ADDED
+9008750,desogestrel 100 mcg and estradiol 25 mcg oral tablet with desogestrel 125 mcg and estradiol 25 mcg oral tablet with desogestrel 150 mcg and ethinyl estradiol 25 mcg oral tablet,"ntp_type: ""Comb"" -> ""NA"""
+9004300,atazanavir (atazanavir sulfate) 300 mg oral capsule,"ntp_status_effective_time: ""20070531"" -> ""20170418"""
+9015330,"ciprofloxacin (ciprofloxacin, ciprofloxacin hydrochloride) 500 mg prolonged-release oral tablet",DELETED
+9015118,"SARSCoV2 S-protein mRNA, 5'[m27,3'-oGppp(m12'-O)ApG], 3'polyA+linker 30 mcg per 0.3 mL suspension for injection 0.3 mL vial","ntp_status_effective_time: ""20231010"" -> ""20240924"""
+9015060,denosumab 60 mg per mL solution for injection,ADDED
+9000286,atenolol 50 mg oral tablet,"ntp_status_effective_time: ""19881231"" -> ""19891231"""
+d5d5c95de7f375781e04d99c629c8e42,sumatriptan (sumatriptan succinate) 6 mg per 0.5 mL solution for injection,ADDED
+9009386,ethinyl estradiol 30 mcg and levonorgestrel 50 mcg oral tablet with ethinyl estradiol 30 mcg and levonorgestrel 125 mcg oral tablet with ethinyl estradiol 40 mcg and levonorgestrel 750 mcg oral tablet,"ntp_type: ""Comb"" -> ""NA"""
+9015116,"SARSCoV2 S-protein mRNA, 5'[m27,3'-oGppp(m12'-O)ApG], 3'polyA+linker 10 mcg per 0.3 mL suspension for injection 0.3 mL vial","ntp_status_effective_time: ""20231023"" -> ""20240924"""
+6211a9356a3125c4800264e34a34c4f3,semaglutide 4 mg per 3 mL solution for injection,ADDED
+9004809,acetylsalicylic acid 325 mg and caffeine 32 mg oral tablet,"ntp_status_effective_time: ""20251103"" -> ""20261208"""
+9015020,ranibizumab 10 mg per mL solution for injection,ADDED
+9014129,octocog alfa 1500 unit per vial powder for solution for injection with diluent solution,"ntp_status_effective_time: ""20210722"" -> ""20261203"""
+9004329,micafungin sodium 50 mg per vial powder for solution for injection,"ntp_status: ""ACTIVE"" -> ""INACTIVE""
+ntp_status_effective_time: ""20070918"" -> ""20260731"""
+9015119,"SARSCoV2 S-protein mRNA, 5'[m27,3'-oGppp(m12'-O)ApG], 3'polyA+linker 30 mcg per 0.3 mL suspension for injection 1.8 mL vial","ntp_status_effective_time: ""20231010"" -> ""20240924"""
