@@ -1,8 +1,8 @@
 #!/bin/bash -e
 # Must set environment variables PGHOST, PGUSER and PGPASSWORD. PGDATABASE must be unset
-ccdd_qa_release_date="20261102"
-ccdd_current_release_date="20261104"
-db_previous_month="ccdd_2026_11_04_132731"
+ccdd_qa_release_date="20261201"
+ccdd_current_release_date="20261207"
+db_previous_month="ccdd_2026_12_07_075042"
 ccdd_current_date=$(date +'%Y%m%d')
 baseDir="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 distDir="$baseDir/../dist/$ccdd_current_date"

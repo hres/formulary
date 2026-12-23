@@ -1,11 +1,11 @@
 [
   {
-    "ccdd_date": "2026-12-01",
-    "db_previous_month": "ccdd_2026_11_04_132731",
-    "ccdd_qa_release_date": "20261102",
-    "ccdd_current_release_date": "20261104",
-    "dpd_extract_date": "2026-11-27",
-    "dpd_extract_directory": "/home/cyanofsky/dpd/dpd_20261127",
+    "ccdd_date": "2027-01-04",
+    "db_previous_month": "ccdd_2026_12_07_075042",
+    "ccdd_qa_release_date": "20261201",
+    "ccdd_current_release_date": "20261207",
+    "dpd_extract_date": "2026-12-23",
+    "dpd_extract_directory": "/home/cyanofsky/dpd/dpd_20261223",
     "preQA": true,
     "pgloaded_file_dir": "/home/cyanofsky/git/formulary/src/pgloaded"
   }
