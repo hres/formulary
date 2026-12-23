@@ -93,11 +93,6 @@ ccdd_code,ccdd_type,status,status_effective_time
 9000005,ntp,Deprec,2024-04-02
 8002496,tm,Inactive,2024-09-24
 02541866,mp,Inactive,2024-09-24
-9014986,ntp,Inactive,2024-09-24
-9014985,ntp,Inactive,2024-09-24
-9014984,ntp,Inactive,2024-09-24
-9014983,ntp,Inactive,2024-09-24
-9014936,ntp,Inactive,2024-09-24
 9015112,ntp,Active,2024-09-24
 9015119,ntp,Active,2024-09-24
 9015118,ntp,Active,2024-09-24
@@ -150,3 +145,9 @@ ccdd_code,ccdd_type,status,status_effective_time
 9008749,ntp,Deprec,2026-11-02
 9009386,ntp,Deprec,2026-11-02
 9009387,ntp,Deprec,2026-11-02
+9014936,ntp,Deprec,2026-12-01
+9014983,ntp,Deprec,2026-12-01
+9014984,ntp,Deprec,2026-12-01
+9014985,ntp,Deprec,2026-12-01
+9014986,ntp,Deprec,2026-12-01
+77700962,mp,Inactive,2026-12-01
